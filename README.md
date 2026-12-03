@@ -23,3 +23,5 @@ You can use the PHP classic functions :
 eZ Publish Specific Sort Function
 ---------------------
 * ezsort : Sort an ezobject or eznode list by attribute value (ex: priority, can_read, is_hidden, class_identifier, etc.)
+
+**Official status:** Officially Approved for Exponential 6.
